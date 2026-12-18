@@ -1,0 +1,5 @@
+# Gerado por compilar.ps1
+*.exe
+# Gravações de tela: mostram contas e arquivos pessoais
+updates/
+*.mp4

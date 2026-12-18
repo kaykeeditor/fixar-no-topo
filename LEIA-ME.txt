@@ -1,0 +1,12 @@
+FIXAR NO TOPO
+
+Instalar: dê dois cliques em FixarNoTopo.exe.
+Usar: botão direito na pasta ou no atalho > Mostrar mais opções > Fixar no topo / Desafixar do topo.
+      (atalho: Shift + botão direito abre o menu completo direto)
+Desinstalar: Configurações > Aplicativos > Fixar no topo. Todas as pastas voltam ao normal.
+
+O que muda na pasta fixada: ela ganha um arquivo oculto desktop.ini (nome exibido) e
+as datas de modificação e de criação passam a ser 2099 (voltam ao desafixar). O nome real e o conteúdo não mudam.
+No atalho fixado, o próprio arquivo do atalho é renomeado (ganha o alfinete) até você desafixar.
+
+Para mexer no código: edite FixarNoTopo.cs, rode compilar.ps1 e depois testar.ps1.
